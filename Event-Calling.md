@@ -27,4 +27,4 @@ But of course, you can always stick to the traditional method of an `Anonymous I
     }, MyEvent.class, new String("Test"));
 
 ***
-**[[Last Page: Event Unregistering|Event-Unregistering]] . . . [[Next Section: EventListener|EventListener]]**
+**[[Last Page: Event Unregistering|Event-Unregistering]] . . . [[Next Page: EventListener|EventListener]]**
