@@ -1,10 +1,11 @@
 ##### Table of Contents
 
-* Creating an Event
-    * Registering an Event
-    * Unregistering an Event
-    * Calling an Event
-* Creating an EventListener
-    * Registering an EventListener
-    * Unregistering an EventListener
-    * Using EventHandlers
+* **Event**
+    * Registering
+    * Unregistering
+    * Running
+* **EventListener**
+    * Registering
+    * Unregistering
+* **EventHandler**
+    * Using
