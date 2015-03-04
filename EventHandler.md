@@ -5,4 +5,4 @@ The annotation to be the marker for when a method handles an `Event`.
 * [[Using|EventHandler-Using]]
 
 ***
-**[[Last Page: EventListener Unregistering|EventListener-Unregistering]]**
+**[[Last Page: EventListener Unregistering|EventListener-Unregistering]] . . . [[Next Page: EventHandler Using|EventHandler-Using]]**
