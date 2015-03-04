@@ -1,1 +1,1 @@
-**EcrosoGames** *[Visit Website](http://ecrosogames.webs.com/)* A non-profit software and video game company.
+[Visit Website](http://ecrosogames.webs.com/) -- **EcrosoGames** *A non-profit software and video game company.*
