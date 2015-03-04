@@ -7,4 +7,4 @@ An `Event` is something that should be handled by the `EventManager`.
 * [[Unregistering|Event-Unregistering]]
 
 ***
-**[[Last Section: Home|Home]] . . . [[Next Page: Event Creating|Event-Creating]]**
+**[[Last Page: Home|Home]] . . . [[Next Page: Event Creating|Event-Creating]]**
