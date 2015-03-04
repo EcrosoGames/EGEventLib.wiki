@@ -4,4 +4,4 @@ For example, if I wanted to make an `Event` and call the class `MyEvent`:
 
     public class MyEvent extends Event ...
 ***
-**[[Last Page: Home|Home]] . . . [[Next Page: Event Registering|Event-Registering]]**
+**[[Last Page: Event|Event]] . . . [[Next Page: Event Registering|Event-Registering]]**
