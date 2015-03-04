@@ -1,5 +1,3 @@
-# Registering your Event Class
-
 Registering your `Event` class is what makes this `Event` useful. To register, use this method in the `EventManager`:
 
 EventManager.registerEventClass(Class<? extends Event> eventClass);
