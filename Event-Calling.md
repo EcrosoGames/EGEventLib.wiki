@@ -10,7 +10,7 @@ If MyEvent.class has a constructor of just one `String`, it would be like so:
 
 What will happen is all of the `EventHandlers` will do their job, but nothing else happens otherwise.
 
-The other way is to have an `EventExecutor` in the first parameter. `EventExecutor` is a `Functional interface`, so Lambda works with it.
+The other way is to have an `EventExecutor` in the first parameter. `EventExecutor` is a `Functional Interface`, so Lambda works with it.
 
     // the parameter event will be of the provided class.
     // In this case, event will be of type MyEvent.
@@ -25,3 +25,6 @@ But of course, you can always stick to the traditional method of an `Anonymous I
             // code here.
         }
     }, MyEvent.class, new String("Test"));
+
+***
+**[[Last Page: Event Unregistering]]**
