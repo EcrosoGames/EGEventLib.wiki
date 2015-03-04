@@ -5,4 +5,4 @@ EGEventLib is an Annotated Event Managing System. It uses Annotations to manage 
 Take a look at the `Table of Contents` on the `Sidebar` to navigate.
 
 ***
-**[[Next Page: Event Creating|Event Creating]]**
+**[[Next Page: Event|Event]]**
