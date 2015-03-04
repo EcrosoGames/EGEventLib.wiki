@@ -9,3 +9,6 @@ So, since in we created an `Event` called `MyEvent`, we can register it like thi
 EventManager.registerEventClass(MyEvent.class);
 
 When an `Event` is called, if the called `Event` isn't registered, the `Logger` writes a message and cancels it.
+
+***
+**[[Last Page: Event Creating|Event-Creating]] . . . [[Next Page: Event Unregistering|Event-Unregistering]]**
