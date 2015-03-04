@@ -5,4 +5,4 @@ To create an `EventListener`, just create a new class, and `implement EventListe
     public class MyEventListener implements EventListener ...
 
 ***
-**[[Next Page: EventListener Registering|EventListener-Registering]]**
+**[[Last Page: EventListener|EventListener]] . . . [[Next Page: EventListener Registering|EventListener-Registering]]**
